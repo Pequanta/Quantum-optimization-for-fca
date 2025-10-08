@@ -46,12 +46,13 @@ This branch focuses on **link prediction** using biclique selection within conce
 
 1. Clone the repository:  
    ```bash
-   git clone <repo-url>
-   cd <repo-name>
+   git clone https://github.com/iCog-Labs-Dev/Quantum-optimization-for-fca
+   cd Quantum-optimization-for-fca
 
 # For JSM Classification
 git checkout jsm-classification
 
 # For Link Prediction
 git checkout link-prediction
+
 
