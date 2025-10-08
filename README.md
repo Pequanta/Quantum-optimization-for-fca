@@ -42,17 +42,6 @@ This branch focuses on **link prediction** using biclique selection within conce
 
 ---
 
-## ⚖️ Comparison  
-
-| Aspect              | JSM Classification | Link Prediction |
-|---------------------|--------------------|-----------------|
-| **Goal**            | Hypothesis-based classification | Dataset-driven link prediction |
-| **Concept Handling**| Iceberg FCA with pruning | Full lattice with biclique selection |
-| **Optimization**    | Gain vs. rule count (QUBO) | Set cover + feature importance (QUBO) |
-| **Output**          | Positive hypotheses for classification | Selected bicliques for prediction |
-
----
-
 ## 🚀 How to Use  
 
 1. Clone the repository:  
@@ -65,3 +54,4 @@ git checkout jsm-classification
 
 # For Link Prediction
 git checkout link-prediction
+
